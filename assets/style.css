@@ -233,16 +233,12 @@ h1 em{font-style:normal;background:linear-gradient(to right,#4285f4,#a142f4,#ea4
 @media(max-width:899px){.faq{grid-template-columns:1fr}}
 
 /* 문의 */
-.contact{background:var(--contact);color:#fff;border-radius:var(--r-xxl);padding:clamp(32px,5vw,80px)}
+.contact{background:var(--primary-container);color:var(--on-primary-container);border-radius:var(--r-xxl);padding:clamp(32px,5vw,80px)}
 .contact p{margin:20px 0 36px;max-width:34em}
-.invert{background:#fff;color:#141414}
+.invert{background:var(--primary);color:var(--on-primary)}
 .onprim{background:rgb(255 255 255/.16)}
-.contact :focus-visible{outline-color:#fff}
-/* 다크 모드에서는 흰 배경으로 눈부신 빨강을 피함 */
-.dark .contact{background:var(--primary-container);color:var(--on-primary-container)}
-.dark .contact .invert{background:var(--primary);color:var(--on-primary)}
+.contact :focus-visible{outline-color:var(--on-primary-container)}
 .dark .contact .onprim{background:#dedede}
-.dark .contact :focus-visible{outline-color:#141414}
 @media(max-width:899px){.contact{border-radius:var(--r-xl2)}}
 @media(max-width:599px){.contact .btn{width:100%}}
 .foot{padding-top:40px;padding-bottom:40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;color:var(--on-surface-variant);font-size:1rem}
